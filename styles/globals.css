@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { --accent-indigo: #6366f1; --accent-gold: #facc15; }
+body { @apply bg-slate-900 text-slate-100; }
+.card { @apply bg-white/5 border border-white/6 rounded-xl p-6 shadow-sm; }
+a { @apply underline; }
